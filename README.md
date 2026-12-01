@@ -1,5 +1,9 @@
 # Z_CONTINUOUS_DEPLOYMENT
 
+> [!WARNING]
+> This project is not continued.
+> Use [abapGit automatic pull](https://docs.abapgit.org/user-guide/repo-settings/background-mode.html#background-mode) instead.
+
 Continuous deployment **from git into SAP development systems**, with abapGit as the engine: an ABAP batch job
 inside the system polls git for a new version tag (`vX.Y.Z`, optionally `-suffix`) on abapGit-managed
 repositories and deploys it with an abapGit pull. It needs only an **outbound** HTTPS connection - nothing is
